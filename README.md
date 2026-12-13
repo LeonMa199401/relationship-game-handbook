@@ -1,6 +1,8 @@
-# relationship-game-handbook
+# 两性关系博弈手册
 
 **两性关系全流程决策判据手册** —— 一个可装进四种 Agent 工具的开源 skill。
+
+`relationship-game-handbook` 是本 skill 的英文标识（平台要求 name 为 hyphen-case），中文名以 `display_name` 为准。
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
 
