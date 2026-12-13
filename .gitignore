@@ -1,0 +1,12 @@
+# 临时与系统
+_*.py
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# 本地数据
+*.db
+*.db-wal
+*.db-shm
+_wx_dec/
