@@ -1,5 +1,15 @@
 # 两性关系博弈手册
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 **两性关系全流程决策判据手册** —— 一个可装进四种 Agent 工具的开源 skill。
 
 `relationship-game-handbook` 是本 skill 的英文标识（平台要求 name 为 hyphen-case），中文名以 `display_name` 为准。
