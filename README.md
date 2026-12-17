@@ -7,6 +7,7 @@
 **唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
 
 🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+📄 **PDF 版** → [relationship-game-handbook-v2.1.0.pdf](relationship-game-handbook-v2.1.0.pdf)（v2.1.0）
 
 <!-- one-po-slogan -->
 
